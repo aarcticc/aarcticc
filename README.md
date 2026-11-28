@@ -20,8 +20,13 @@
 ## Tech Stack
 
 ### Operating Systems
-![Fedora](https://img.shields.io/badge/-Fedora_Linux-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
-![FreeBSD](https://img.shields.io/badge/-FreeBSD-AB2B28?style=for-the-badge&logo=freebsd&logoColor=white)
+![Fedora](https://img.shields.io/badge/Fedora-%23294172.svg?style=for-the-badge&logo=fedora&logoColor=white)
+![Sway](https://img.shields.io/badge/Sway-%2368751C.svg?style=for-the-badge&logo=sway&logoColor=white)
+
+![FreeBSD](https://img.shields.io/badge/FreeBSD-%23870000.svg?style=for-the-badge&logo=freebsd&logoColor=white)
+![XFCE](https://img.shields.io/badge/XFCE-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=white)
+
+![macOS](https://img.shields.io/badge/mac%20os-%23000000.svg?style=for-the-badge&logo=macos&logoColor=F0F0F0&logoSize=auto)
 
 ### Languages & Frameworks
 ![C](https://img.shields.io/badge/-C-00599C?style=for-the-badge&logo=c&logoColor=white)
@@ -33,16 +38,16 @@
 ![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ### Editors / IDEs
-![Neovim](https://img.shields.io/badge/-Neovim-57A143?style=for-the-badge&logo=neovim&logoColor=white)
+![Neovim](https://img.shields.io/badge/neovim-%2357A143.svg?style=for-the-badge&logo=neovim&logoColor=white)
 ![VS Code](https://img.shields.io/badge/-VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ## Featured Project
 
-### Forgotten Dreams
-A story game made with C and Lua, exploring interactive narrative.
-```zsh
-┌(aarcticc@system)-[~/forgotten_dreams]
-└─$ git commit -m "first release in the future"
+### A implementation of the game Snake in C/C++
+For getting back into programming
+```bash
+┌(aarcticc@system)-[~/gl_snake]
+└─$ git clone https://github.com/aarcticc/opengl_snake.git
 ```
 
 </div>
