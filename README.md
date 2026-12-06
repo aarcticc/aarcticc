@@ -41,7 +41,7 @@
 
 ## Featured Project
 
-### A implementation of the game Snake in C/C++
+### A snake game in C/C++
 For getting back into programming
 ```bash
 ┌(aarcticc@system)-[~/gl_snake]
