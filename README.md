@@ -2,7 +2,7 @@
 
 # Good day, I'm aarcticc
 
-### Aspiring systems programmer  • Unix enthusiast
+### Cybersec enthusiast • Unix lover
 
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:aaarcticcc@proton.me)
 
